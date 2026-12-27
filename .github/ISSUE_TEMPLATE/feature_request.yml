@@ -1,0 +1,29 @@
+name: Proponer una mejora
+description: Comparte una idea para hacer Krokeme más útil.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Mind
+        - Collections
+        - Vault
+        - General / Nueva idea
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: ¿Qué te gustaría poder hacer?
+      placeholder: Describe tu idea con claridad.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: ¿En qué situación te ayudaría? (opcional)
+      placeholder: Cuéntanos brevemente tu flujo de trabajo o qué problema resuelve.
