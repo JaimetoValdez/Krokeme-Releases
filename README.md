@@ -1,25 +1,25 @@
 # Krokeme
 
-**Guarda lo que te importa. Encuentra lo que buscas. Protege lo tuyo.**
+**Keep what matters. Find what you need. Protect what's yours.**
 
-[Descargas](https://github.com/JaimetoValdez/Krokeme-Releases/releases) · [Reportar un error](https://github.com/JaimetoValdez/Krokeme-Releases/issues/new/choose) · [Ideas](https://github.com/JaimetoValdez/Krokeme-Releases/discussions)
+[Releases](https://github.com/JaimetoValdez/Krokeme-Releases/releases) · [Report a bug](https://github.com/JaimetoValdez/Krokeme-Releases/issues/new/choose) · [Ideas](https://github.com/JaimetoValdez/Krokeme-Releases/discussions)
 
 ---
 
-- **Mind** — Tu tablero visual. Todo a la vista, rápido y en orden.
-- **Collections** — Agrupa tus ideas sin duplicar archivos.
-- **Vault** — Tu espacio privado, cifrado y bajo tu control.
+- **Mind** — Your visual board. Everything in sight, fast and in order.
+- **Collections** — Group your ideas without duplicating files.
+- **Vault** — Your private space, encrypted and under your control.
 
-*Local primero. Sin nube obligatoria. Más herramientas llegarán con el tiempo.*
+*Local-first. No cloud required. More tools will follow over time.*
 
-## Empezar
+## Getting started
 
-1. Descarga la última versión desde [Releases](https://github.com/JaimetoValdez/Krokeme-Releases/releases).
-2. Extrae el archivo completo y abre `Krokeme.exe`.
-3. Elige tu carpeta de biblioteca.
+1. Download the latest release from [Releases](https://github.com/JaimetoValdez/Krokeme-Releases/releases).
+2. Extract the archive and open `Krokeme.exe`.
+3. Choose your library folder.
 
-> Primera beta (`4.0.0-beta.1`) en preparación.
+> First public beta (`4.0.0-beta.1`) is in preparation.
 
-## Soporte
+## Support
 
-Reporta errores en [Issues](https://github.com/JaimetoValdez/Krokeme-Releases/issues/new/choose) sin incluir datos personales ni contenido privado.
+Report bugs in [Issues](https://github.com/JaimetoValdez/Krokeme-Releases/issues/new/choose) without including personal data or private content.
