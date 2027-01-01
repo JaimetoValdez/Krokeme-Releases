@@ -14,11 +14,20 @@
 
 ## Getting started
 
-1. Download the latest release from [Releases](https://github.com/JaimetoValdez/Krokeme-Releases/releases).
-2. Extract the archive and open `Krokeme.exe`.
-3. Choose your library folder.
+1. Download the installer from [Releases](https://github.com/JaimetoValdez/Krokeme-Releases/releases) and open it.
+2. Choose your library folder.
 
-> First public beta (`4.0.0-beta.1`) is in preparation.
+## Optional tools
+
+Krokeme works on its own. To save videos and photos from links, install the download tools with one click. They come from their official sources and can be removed at any time.
+
+## Responsible use
+
+Only save content that is yours or that you have permission to save. Krokeme does not bypass DRM or paywalls.
+
+## Credits
+
+[yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense) · [gallery-dl](https://codeberg.org/mikf/gallery-dl) (GPL-2.0) · [FFmpeg](https://ffmpeg.org/legal.html) (LGPL-3.0) · [QuickJS-ng](https://github.com/quickjs-ng/quickjs) (MIT) · [Deno](https://github.com/denoland/deno) (MIT) · [Python](https://docs.python.org/3/license.html) (PSF-2.0) · [OpenAI Apps SDK UI](https://github.com/openai/apps-sdk-ui) icons (MIT)
 
 ## Support
 
